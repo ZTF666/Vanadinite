@@ -1,0 +1,14 @@
+# Compiled binary
+/vanadinite
+
+# Internal design docs
+VANADINITE.md
+VANADINITE_REWORKED.md
+
+# Editor / OS clutter
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
